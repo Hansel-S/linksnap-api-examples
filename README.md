@@ -37,7 +37,7 @@ async function getLinkPreview() {
   const data = await response.json();
   console.log(data);
 }
-
+getLinkPreview();
 ```
 
 ### Python (`requests`)
